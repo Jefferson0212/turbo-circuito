@@ -1,0 +1,86 @@
+{
+ "P01": {
+  "load_s": 0.8,
+  "model": "glb",
+  "countdown_s": 4.52,
+  "errors": []
+ },
+ "P02": {
+  "max_speed": 44.6,
+  "limit": 36,
+  "kmh_max": 207,
+  "heading_delta_A": 1.69
+ },
+ "P03": {
+  "cone": {
+   "hit": true,
+   "conesHit": 1,
+   "tl": 117.04769999999995
+  },
+  "time_before": 119.9,
+  "barrier_max_dist": 13.4,
+  "barrier_limit": 13.4,
+  "nitro_before": 0,
+  "nitro_after": 1,
+  "after_space": {
+   "boost": true,
+   "state": "JUGANDO",
+   "raceTime": 9.447300000000046
+  }
+ },
+ "P04": {
+  "finish": {
+   "state": "VICTORIA",
+   "laps": [
+    15.36,
+    13.71,
+    13.62
+   ],
+   "race": 42.74,
+   "best": 42.68449999999998,
+   "cones": 5,
+   "barrier": 11
+  },
+  "after_R": {
+   "state": "CUENTA_ATRAS",
+   "lap": 1,
+   "cp": 1,
+   "conesUp": true,
+   "t": 120
+  },
+  "forced_timeout": "DERROTA"
+ },
+ "P05": {
+  "stuck_key": {
+   "speed_before": 16.5,
+   "speed_after": 40.5,
+   "up_after_blur": true
+  },
+  "long_frame": {
+   "before": {
+    "idx": 202,
+    "cp": 1,
+    "tl": 119.93669999999996
+   },
+   "after": {
+    "idx": 228,
+    "cp": 1,
+    "tl": 116.47669999999995,
+    "dist": 13.400000000000002,
+    "state": "JUGANDO",
+    "lapsLeft": 1
+   }
+  },
+  "space_after_click": {
+   "raceTime_before": 2.02,
+   "after": {
+    "state": "JUGANDO",
+    "raceTime": 2.536000000000001
+   }
+  },
+  "resize_aspect": 1
+ },
+ "fps_headless_700x700": 20.3,
+ "errors": [],
+ "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.88 Safari/537.36"
+}

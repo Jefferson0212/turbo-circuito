@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Exportar kart a GLB</title>
+<script type="importmap">
+{ "imports": { "three": "../lib/three/three.module.js", "three/addons/": "../lib/three/addons/" } }
+</script>
+</head>
+<body style="font-family:sans-serif">
+<p>Genera <code>kart.glb</code> a partir de <code>src/KartFactory.js</code>. Guarde el archivo descargado en <code>assets/models/</code>.</p>
+<button id="btn">Exportar kart.glb</button>
+<script type="module">
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+import { buildKart } from '../src/KartFactory.js';
+
+async function exportKart() {
+  const kart = buildKart();
+  const glb = await new GLTFExporter().parseAsync(kart, { binary: true });
+  return glb; // ArrayBuffer
+}
+window.exportKart = exportKart; // usado también por la exportación automatizada
+
+document.getElementById('btn').onclick = async () => {
+  const glb = await exportKart();
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([glb], { type: 'model/gltf-binary' }));
+  a.download = 'kart.glb';
+  a.click();
+};
+</script>
+</body>
+</html>
